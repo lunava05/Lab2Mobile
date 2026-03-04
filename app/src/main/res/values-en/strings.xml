@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Galary</string>
+    <string name="title1">The Abduction of Europa</string>
+    <string name="author1">Rembrandt</string>
+    <string name="author2">Marc Chagall</string>
+    <string name="title3">The Lady of Shalott</string>
+    <string name="author3">John Waterhouse</string>
+    <string name="title2">Over the Town</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+</resources>

@@ -1,3 +1,11 @@
 <resources>
-    <string name="app_name">Lab2Mobile</string>
+    <string name="app_name">Galary</string>
+    <string name="title1">Похищение Европы</string>
+    <string name="author1">Рембрандт</string>
+    <string name="title2">Над городом</string>
+    <string name="author2">Марк Шагал</string>
+    <string name="title3">Леди из Шалот</string>
+    <string name="author3">Джон Уотерхаус</string>
+    <string name="previous">Предыдущий</string>
+    <string name="next">Следующий</string>
 </resources>
